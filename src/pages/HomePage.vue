@@ -130,10 +130,10 @@ const { locale } = useI18n()
 const currentLang = computed(() => locale.value)
 
 const bannerImg = computed(() =>
-  currentLang.value === 'en' ? '/assets/img/logo_en.jpeg' : '/assets/img/logo_es.jpeg',
+  currentLang.value === 'en' ? 'assets/img/logo_en.jpeg' : 'assets/img/logo_es.jpeg',
 )
 
-const founderImg = '/assets/img/ivan_gati.png'
+const founderImg = 'assets/img/ivan_gati.png'
 </script>
 
 <style scoped>

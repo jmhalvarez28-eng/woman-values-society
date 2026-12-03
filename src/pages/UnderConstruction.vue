@@ -2,7 +2,7 @@
   <q-page class="flex flex-center q-pa-lg">
     <div class="under-construction">
       <q-img
-        src="/assets/img/on_dev.svg"
+        src="assets/img/on_dev.svg"
         alt="Under Construction"
         class="under-construction-img"
       />

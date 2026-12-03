@@ -7,7 +7,7 @@
       </h2>
 
       <img
-        src="/assets/img/social_thinking.svg"
+        src="assets/img/social_thinking.svg"
         :alt="$t('CONTACT_INFORMATION.IMAGE_ALT')"
         width="300"
         class="contact-content__image q-mb-lg"

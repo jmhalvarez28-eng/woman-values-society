@@ -7,7 +7,7 @@
       </h1>
 
       <q-img
-        src="/assets/img/social_thinking.svg"
+        src="assets/img/social_thinking.svg"
         alt="Social Thinking"
         class="get-involved-img q-mb-xl"
         fit="contain"

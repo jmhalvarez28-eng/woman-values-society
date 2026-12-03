@@ -3,14 +3,14 @@
 
 const country = (en, es, code) => ({
   name: { en, es },
-  flag: `/assets/img/flags/${code}.png`,
+  flag: `assets/img/flags/${code}.png`,
 })
 
 export const continents = [
   {
     key: 'AMERICA',
     name: { en: 'America', es: 'América' },
-    image: '/assets/img/continents/Americas_p1CN.png',
+    image: 'assets/img/continents/Americas_p1CN.png',
     countries: [
       country('Argentina', 'Argentina', 'ar'),
       country('Brazil', 'Brasil', 'br'),
@@ -31,7 +31,7 @@ export const continents = [
   {
     key: 'EUROPE',
     name: { en: 'Europe', es: 'Europa' },
-    image: '/assets/img/continents/Europe_p1CN.png',
+    image: 'assets/img/continents/Europe_p1CN.png',
     countries: [
       country('Germany', 'Alemania', 'de'),
       country('Spain', 'España', 'es'),
@@ -50,7 +50,7 @@ export const continents = [
   {
     key: 'ASIA',
     name: { en: 'Asia', es: 'Asia' },
-    image: '/assets/img/continents/Asia_p1CN.png',
+    image: 'assets/img/continents/Asia_p1CN.png',
     countries: [
       country('Saudi Arabia', 'Arabia Saudita', 'sa'),
       country('Bangladesh', 'Bangladés', 'bd'),
@@ -69,7 +69,7 @@ export const continents = [
   {
     key: 'AFRICA',
     name: { en: 'Africa', es: 'África' },
-    image: '/assets/img/continents/Africa_p1CN.png',
+    image: 'assets/img/continents/Africa_p1CN.png',
     countries: [
       country('Angola', 'Angola', 'ao'),
       country('Algeria', 'Argelia', 'dz'),
@@ -87,7 +87,7 @@ export const continents = [
   {
     key: 'OCEANIA',
     name: { en: 'Oceania', es: 'Oceanía' },
-    image: '/assets/img/continents/Oceania_p1CN.png',
+    image: 'assets/img/continents/Oceania_p1CN.png',
     countries: [
       country('Australia', 'Australia', 'au'),
       country('Fiji', 'Fiyi', 'fj'),

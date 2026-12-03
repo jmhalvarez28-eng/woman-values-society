@@ -50,7 +50,7 @@
 const products = [
   {
     id: 1,
-    image: '/assets/img/book_GhjF.png',
+    image: 'assets/img/book_GhjF.png',
     nameKey: 'MENU.ONLINE_SHOP_PRODUCT_1_NAME',
     descKey: 'MENU.ONLINE_SHOP_PRODUCT_1_DESC',
     price: '24,99 US$',
@@ -58,7 +58,7 @@ const products = [
   },
   {
     id: 2,
-    image: '/assets/img/p-blanco1_GhjF.jpg',
+    image: 'assets/img/p-blanco1_GhjF.jpg',
     nameKey: 'MENU.ONLINE_SHOP_PRODUCT_2_NAME',
     descKey: 'MENU.ONLINE_SHOP_PRODUCT_2_DESC',
     price: '29,99 US$',
@@ -66,7 +66,7 @@ const products = [
   },
   {
     id: 3,
-    image: '/assets/img/p-negro2_GhjF.jpg',
+    image: 'assets/img/p-negro2_GhjF.jpg',
     nameKey: 'MENU.ONLINE_SHOP_PRODUCT_3_NAME',
     descKey: 'MENU.ONLINE_SHOP_PRODUCT_3_DESC',
     price: '29,99 US$',

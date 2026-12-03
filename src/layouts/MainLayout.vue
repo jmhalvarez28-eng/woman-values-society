@@ -593,7 +593,7 @@ const { locale } = useI18n()
 const currentLang = computed(() => locale.value)
 
 const logoImg = computed(() =>
-  currentLang.value === 'en' ? '/assets/img/logo_en.jpeg' : '/assets/img/logo_es.jpeg',
+  currentLang.value === 'en' ? 'assets/img/logo_en.jpeg' : 'assets/img/logo_es.jpeg',
 )
 
 const toggleLanguage = () => {
