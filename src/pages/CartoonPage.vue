@@ -8,7 +8,7 @@
 
       <div class="video-container">
         <video controls class="cartoon-video">
-          <source src="/assets/video/wvs-cartoon.mp4" type="video/mp4" />
+          <source src="assets/video/wvs-cartoon.mp4" type="video/mp4" />
           {{ $t('MENU.CARTOON_VALUES_FOUNDATION') }}
         </video>
       </div>
