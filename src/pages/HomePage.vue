@@ -24,7 +24,7 @@
         <!--<div class="section-kicker text-center">{{ $t('BANNER.DESCRIPTION.PURPOSE') }}</div>-->
         <h2 class="section-heading text-center">{{ $t('HOME.EVOLUTION_ARRIVED') }}</h2>
         <h2 class="section-heading text-center">{{ $t('HOME.PREVENTIVE_ORG') }}</h2>
-        <h2 class="section-heading text-center">{{ $t('BANNER.NAME_APP') }}</h2>
+        <h2 class="section-heading text-center">Women Values Society</h2>
         <div>
           <h2 class="section-heading2 text-center">{{ $t('HOME.DEVELOPED') }}</h2>
           <h2 class="section-heading2 text-center">{{ $t('HOME.MTHOUGHTS') }}</h2>

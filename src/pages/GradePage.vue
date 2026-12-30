@@ -71,11 +71,13 @@ watch(grade, () => {
   justify-content: center;
   max-width: 1000px;
   margin: 0 auto 16px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 
 .semester-selector button {
-  min-width: 160px;
+  flex: 1 1 0;
+  max-width: 220px;
+  min-width: 0;
   padding: 10px 16px;
   border: 1px solid rgba(27, 27, 80, 0.18);
   border-radius: 8px;

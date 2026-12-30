@@ -42,8 +42,8 @@ export default {
   HOME: {
     EVOLUTION_ARRIVED: 'La Evolución de la Mujer ha Llegado',
     PREVENTIVE_ORG: 'Creando la Organización Preventiva',
-    DEVELOPED: 'La Fundación de Valores de la Mujer ha desarrollado',
-    MTHOUGHTS: 'M-Pautas sobre pensamientos y valores,',
+    DEVELOPED: 'Women Values Society ha desarrollado',
+    MTHOUGHTS: 'M-Thoughts sobre pensamientos y valores,',
     INSPIRATIONAL: 'creando discusiones inspiradoras sobre valores familiares',
   },
   GENERAL_INSTRUCTIONS: 'Instrucciones Generales',

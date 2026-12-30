@@ -187,6 +187,8 @@ const subLetter = (items, idx) => {
 .week-button {
   width: 100%;
   text-align: left;
+  padding: 2px 10px;
+  min-height: 0;
 }
 
 .week-items p {
@@ -204,7 +206,7 @@ const subLetter = (items, idx) => {
   background-color: #3b82f6;
   color: #fff;
   font-weight: 600;
-  padding: 16px 20px;
+  padding: 10px 16px;
 }
 
 .static-panel__header--month {
