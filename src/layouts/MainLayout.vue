@@ -155,6 +155,46 @@
                 </q-item-section>
                 <q-item-section>{{ $t('MENU.FACEBOOK') }}</q-item-section>
               </q-item>
+              <q-item
+                clickable
+                v-close-popup
+                tag="a"
+                href="https://womanvaluessocietyblog.blogspot.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <q-item-section avatar>
+                  <q-icon>
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                      <path
+                        fill="currentColor"
+                        d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-3 11.5A3.5 3.5 0 0 1 12.5 18H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h3.5A3.5 3.5 0 0 1 16 9.5c0 .6-.15 1.16-.42 1.65.86.64 1.42 1.66 1.42 2.85ZM9 10h3.5a.5.5 0 0 0 0-1H9a1 1 0 1 0 0 2v-1Zm3.5 4H9a1 1 0 1 1 0-2h3.5a1 1 0 1 1 0 2Z"
+                      />
+                    </svg>
+                  </q-icon>
+                </q-item-section>
+                <q-item-section>Blog (En)</q-item-section>
+              </q-item>
+              <q-item
+                clickable
+                v-close-popup
+                tag="a"
+                href="https://womanvaluessociety.blogspot.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <q-item-section avatar>
+                  <q-icon>
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                      <path
+                        fill="currentColor"
+                        d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-3 11.5A3.5 3.5 0 0 1 12.5 18H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h3.5A3.5 3.5 0 0 1 16 9.5c0 .6-.15 1.16-.42 1.65.86.64 1.42 1.66 1.42 2.85ZM9 10h3.5a.5.5 0 0 0 0-1H9a1 1 0 1 0 0 2v-1Zm3.5 4H9a1 1 0 1 1 0-2h3.5a1 1 0 1 1 0 2Z"
+                      />
+                    </svg>
+                  </q-icon>
+                </q-item-section>
+                <q-item-section>Blog (Es)</q-item-section>
+              </q-item>
             </q-list>
           </q-btn-dropdown>
 
@@ -455,6 +495,50 @@
                 </q-icon>
               </q-item-section>
               <q-item-section>{{ $t('MENU.FACEBOOK') }}</q-item-section>
+            </q-item>
+            <q-item
+              clickable
+              v-ripple
+              tag="a"
+              href="https://womanvaluessocietyblog.blogspot.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="q-pl-lg"
+              @click="leftDrawerOpen = false"
+            >
+              <q-item-section avatar>
+                <q-icon>
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-3 11.5A3.5 3.5 0 0 1 12.5 18H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h3.5A3.5 3.5 0 0 1 16 9.5c0 .6-.15 1.16-.42 1.65.86.64 1.42 1.66 1.42 2.85ZM9 10h3.5a.5.5 0 0 0 0-1H9a1 1 0 1 0 0 2v-1Zm3.5 4H9a1 1 0 1 1 0-2h3.5a1 1 0 1 1 0 2Z"
+                    />
+                  </svg>
+                </q-icon>
+              </q-item-section>
+              <q-item-section>Blog (En)</q-item-section>
+            </q-item>
+            <q-item
+              clickable
+              v-ripple
+              tag="a"
+              href="https://womanvaluessociety.blogspot.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="q-pl-lg"
+              @click="leftDrawerOpen = false"
+            >
+              <q-item-section avatar>
+                <q-icon>
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-3 11.5A3.5 3.5 0 0 1 12.5 18H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h3.5A3.5 3.5 0 0 1 16 9.5c0 .6-.15 1.16-.42 1.65.86.64 1.42 1.66 1.42 2.85ZM9 10h3.5a.5.5 0 0 0 0-1H9a1 1 0 1 0 0 2v-1Zm3.5 4H9a1 1 0 1 1 0-2h3.5a1 1 0 1 1 0 2Z"
+                    />
+                  </svg>
+                </q-icon>
+              </q-item-section>
+              <q-item-section>Blog (Es)</q-item-section>
             </q-item>
           </q-expansion-item>
 
